@@ -1,0 +1,10 @@
+# Core simulation
+jax[cpu]          # or jax[cuda12] for GPU support
+jax-md
+so3lr
+
+# Structure I/O
+ase
+
+# Numerics (usually installed as dependencies, listed for explicitness)
+numpy
